@@ -1,0 +1,27 @@
+{
+  "name": "tourmis-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP Server for TourMIS Tourism Management Information System API",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "tourmis-server": "./server.js"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --inspect server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "latest",
+    "axios": "^1.6.0"
+  },
+  "keywords": [
+    "mcp",
+    "tourism",
+    "tourmis",
+    "api",
+    "claude"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
